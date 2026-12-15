@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-012247-24F8-FactorialDivisibilityExcessDensityReachesSharpUpperCoefficient",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "16b430e4d46a8bcb1b98e4dc0fba6517e75d17c6f3d3d97bbd55c79e4438f278",
+      "source": {
+        "revision": "5864214020a32bc1c7a81db741e3f5ccb693b0c4",
+        "path": "README.md",
+        "sha256": "c4b187246651721beeede59f28e5a0b7fd035f53c1d9deb65376d1ebfa6a5497",
+        "authors": [
+          "Paul Erdős",
+          "Ronald Graham"
+        ],
+        "locator": "Printed page 77, the final passage starting “In fact, it is no doubt true that”.",
+        "prior_credit": "Erdős and Graham proposed the density-one asymptotic. Eric Li proved a density-one lower bound and a pointwise upper estimate. Li reports an independent announcement of the same lower coefficient by SamKorsky."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every fixed $k$ as above, is $g_k(n)=c_k\\log x+o(\\log x)$ for almost all integers $1\\le n<x$ as the positive integer $x$ tends to infinity? Specifically, does the following limit hold for every $\\varepsilon>0$?\n$$\\lim_{x\\to\\infty}\\frac{\\#\\{n\\in\\mathbb{Z}:1\\le n<x,\\ \\lvert g_k(n)-c_k\\log x\\rvert\\le\\varepsilon\\log x\\}}{x}=1.$$",
+          "title": "Erdős Problem 400: Density-one factorial divisibility excess at the sharp asymptotic bound",
+          "value": "This fixes the coefficient at the sharp asymptotic upper bound and tests whether the proportion of exceptions tends to zero."
+        },
+        "zh": {
+          "statement": "对上述每个固定的 $k$，当正整数 $x$ 趋于无穷时，是否对几乎所有满足 $1\\le n<x$ 的整数 $n$ 都有 $g_k(n)=c_k\\log x+o(\\log x)$？具体地说，以下极限是否对每个 $\\varepsilon>0$ 成立？\n$$\\lim_{x\\to\\infty}\\frac{\\#\\{n\\in\\mathbb{Z}:1\\le n<x,\\ \\lvert g_k(n)-c_k\\log x\\rvert\\le\\varepsilon\\log x\\}}{x}=1.$$",
+          "title": "Erdős 第 400 题的阶乘整除超额密度一极限与最佳渐近上界",
+          "value": "固定系数为渐近上界的最佳系数，并检验例外整数的比例是否趋于零。"
+        }
+      }
+    }
+  }
 }
